@@ -1,8 +1,8 @@
 {
-  "version": "v0.4.364",
-  "name": "ArbiBrowser-update-0.4.364.tar.gz",
-  "url": "https://cdn.jsdelivr.net/gh/Contento-R/ArbiBrowser-dist@main/ArbiBrowser-update-0.4.364.tar.gz",
-  "urlMirror": "https://raw.githubusercontent.com/Contento-R/ArbiBrowser-dist/main/ArbiBrowser-update-0.4.364.tar.gz",
-  "sha256": "8d0fcc129e6e545186a61ee374dfb69f7fadf2fded96733f339d94dcf4ee0e63",
-  "notes": "## ArbiBrowser v0.4.364\n\nЧто изменилось в этой версии:\n\n### ✨ Новое — Вкладки депозита и вывода бирж — всегда под рукой\n\nДве новые галочки в шапке панели: «вкладки депозита» и «вкладки вывода». В главном окне каждого профиля появятся вкладки депозита и вывода тех бирж, что привязаны к профилю (BingX, Gate, MEXC…): посмотреть историю, отменить вывод руками. Закроете — через минуту откроется снова. Служебные окна заявок по-прежнему работают незаметно.\n\n---\nУстановщик для Windows — файл `ArbiBrowser-Setup.exe` ниже. Уже установленная программа предложит обновиться сама."
+  "version": "v0.4.365",
+  "name": "ArbiBrowser-update-0.4.365.tar.gz",
+  "url": "https://cdn.jsdelivr.net/gh/Contento-R/ArbiBrowser-dist@main/ArbiBrowser-update-0.4.365.tar.gz",
+  "urlMirror": "https://raw.githubusercontent.com/Contento-R/ArbiBrowser-dist/main/ArbiBrowser-update-0.4.365.tar.gz",
+  "sha256": "e4075c888df8fc28bb378c449fa6c25b97a4c662d22f28e79f58ba50a9b75ce3",
+  "notes": "## ArbiBrowser v0.4.365\n\nЧто изменилось в этой версии:\n\n### ✨ Новое — Сетка 2×2: у каждой группы профиля — своё окно; архив подписан\n\nЕсли у профиля две группы (например, Zeta и Gamma на одном прокси) и включены «сетка 2×2» и «пометки окон», вторая группа получает своё окно — его можно поставить в отдельную четверть «Разложить окна». В окне группы — её пометка и её вкладки депозита и вывода. Аккаунты из архива подписаны «… · архив» серым и больше не выдают себя за действующую группу.\n\n---\nУстановщик для Windows — файл `ArbiBrowser-Setup.exe` ниже. Уже установленная программа предложит обновиться сама."
 }
