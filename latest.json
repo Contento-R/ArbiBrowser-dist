@@ -1,8 +1,8 @@
 {
-  "version": "v0.4.366",
-  "name": "ArbiBrowser-update-0.4.366.tar.gz",
-  "url": "https://cdn.jsdelivr.net/gh/Contento-R/ArbiBrowser-dist@main/ArbiBrowser-update-0.4.366.tar.gz",
-  "urlMirror": "https://raw.githubusercontent.com/Contento-R/ArbiBrowser-dist/main/ArbiBrowser-update-0.4.366.tar.gz",
-  "sha256": "89054584e4ef76d48863993f8e2b5eec59b108f7ce3708568e5f0eeefe044a06",
-  "notes": "## ArbiBrowser v0.4.366\n\nЧто изменилось в этой версии:\n\n### ✨ Новое — «Проверить обновления» больше не пишет «HTTP 403» зря\n\nКнопка смотрела ещё и в список релизов GitHub, а тот без входа отвечает не чаще 60 раз в час — отсюда «Не удалось проверить обновления: HTTP 403», хотя канал обновлений работал и версия была последней. Теперь правду о версии говорит канал обновлений: последняя версия — «у вас последняя», вышла новая — кнопка «Обновление» как обычно.\n\n---\nУстановщик для Windows — файл `ArbiBrowser-Setup.exe` ниже. Уже установленная программа предложит обновиться сама."
+  "version": "v0.4.367",
+  "name": "ArbiBrowser-update-0.4.367.tar.gz",
+  "url": "https://cdn.jsdelivr.net/gh/Contento-R/ArbiBrowser-dist@main/ArbiBrowser-update-0.4.367.tar.gz",
+  "urlMirror": "https://raw.githubusercontent.com/Contento-R/ArbiBrowser-dist/main/ArbiBrowser-update-0.4.367.tar.gz",
+  "sha256": "24f3bd6c8f9ca1dfa48c87b6f9bb919180103941b884aba93d63a8368da6e126",
+  "notes": "## ArbiBrowser v0.4.367\n\nЧто изменилось в этой версии:\n\n### ✨ Новое — Пометка окна — всегда первой вкладкой; выбор бирж для вкладок депозита и вывода\n\nВкладка-пометка («■ Zeta · BingX · …») теперь всегда первая в окне профиля, сразу за ней — вкладки депозита и вывода; ваши вкладки идут после. Работает с галочкой «пометки окон», после перезапуска профиля. А на карточке каждого профиля появилась строка «вкладки: BingX Д В · Gate Д В…» — снимите галочку, и вкладка депозита (Д) или вывода (В) этой биржи закроется в этом профиле; поставите — откроется. Видно, когда включены «вкладки депозита» или «вкладки вывода».\n\n---\nУстановщик для Windows — файл `ArbiBrowser-Setup.exe` ниже. Уже установленная программа предложит обновиться сама."
 }
