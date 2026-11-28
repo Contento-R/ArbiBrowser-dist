@@ -1,8 +1,8 @@
 {
-  "version": "v0.4.363",
-  "name": "ArbiBrowser-update-0.4.363.tar.gz",
-  "url": "https://cdn.jsdelivr.net/gh/Contento-R/ArbiBrowser-dist@main/ArbiBrowser-update-0.4.363.tar.gz",
-  "urlMirror": "https://raw.githubusercontent.com/Contento-R/ArbiBrowser-dist/main/ArbiBrowser-update-0.4.363.tar.gz",
-  "sha256": "128d1cb3e1f261c5a62ded6a1a1c48411f6c22dba8b33bb16baf5a3ed938ca47",
-  "notes": "## ArbiBrowser v0.4.363\n\nЧто изменилось в этой версии:\n\n### 🔧 Исправление — Сетка 2×2: окно заявки открывается из панели задач\n\nОкна заявок при сетке по-прежнему не ложатся поверх ваших окон. Нужно что-то сделать руками (отменить вывод, посмотреть историю) — щёлкните окно в панели задач: за секунду оно встанет в четверть своего профиля. Через 2 минуты без работы с ним уходит обратно.\n\n---\nУстановщик для Windows — файл `ArbiBrowser-Setup.exe` ниже. Уже установленная программа предложит обновиться сама."
+  "version": "v0.4.364",
+  "name": "ArbiBrowser-update-0.4.364.tar.gz",
+  "url": "https://cdn.jsdelivr.net/gh/Contento-R/ArbiBrowser-dist@main/ArbiBrowser-update-0.4.364.tar.gz",
+  "urlMirror": "https://raw.githubusercontent.com/Contento-R/ArbiBrowser-dist/main/ArbiBrowser-update-0.4.364.tar.gz",
+  "sha256": "8d0fcc129e6e545186a61ee374dfb69f7fadf2fded96733f339d94dcf4ee0e63",
+  "notes": "## ArbiBrowser v0.4.364\n\nЧто изменилось в этой версии:\n\n### ✨ Новое — Вкладки депозита и вывода бирж — всегда под рукой\n\nДве новые галочки в шапке панели: «вкладки депозита» и «вкладки вывода». В главном окне каждого профиля появятся вкладки депозита и вывода тех бирж, что привязаны к профилю (BingX, Gate, MEXC…): посмотреть историю, отменить вывод руками. Закроете — через минуту откроется снова. Служебные окна заявок по-прежнему работают незаметно.\n\n---\nУстановщик для Windows — файл `ArbiBrowser-Setup.exe` ниже. Уже установленная программа предложит обновиться сама."
 }
