@@ -1,8 +1,8 @@
 {
-  "version": "v0.4.374",
-  "name": "ArbiBrowser-update-0.4.374.tar.gz",
-  "url": "https://github.com/Contento-R/ArbiBrowser-dist/releases/download/v0.4.374/ArbiBrowser-update-0.4.374.tar.gz",
-  "urlMirror": "https://cdn.jsdelivr.net/gh/Contento-R/ArbiBrowser-dist@main/ArbiBrowser-update-0.4.374.tar.gz",
-  "sha256": "51fbe0d37d0cf09acd86702bd33895d936c52291105cd645ceaba9f107bf98bd",
-  "notes": "## ArbiBrowser v0.4.374\n\nЧто изменилось в этой версии:\n\n### 🔒 Надёжность — Движок Chromium обновляется сам\n\nРаньше свежий Chromium приезжал только с новым установщиком, а кнопка «Обновление» меняла лишь саму программу — движок месяцами оставался прежним. Теперь ArbiBrowser раз в сутки проверяет стабильную сборку Chromium у Google, сам скачивает её (около 200 МБ) и со следующего запуска программы работает на ней. Профили, входы на биржах и расширения остаются на месте. Версия движка видна в шапке панели рядом с версией ArbiBrowser. Если в настройках выбран свой путь к Chrome — ничего не меняется.\n\n---\nУстановщик для Windows — файл `ArbiBrowser-Setup.exe` ниже. Уже установленная программа предложит обновиться сама."
+  "version": "v0.4.375",
+  "name": "ArbiBrowser-update-0.4.375.tar.gz",
+  "url": "https://github.com/Contento-R/ArbiBrowser-dist/releases/download/v0.4.375/ArbiBrowser-update-0.4.375.tar.gz",
+  "urlMirror": "https://cdn.jsdelivr.net/gh/Contento-R/ArbiBrowser-dist@main/ArbiBrowser-update-0.4.375.tar.gz",
+  "sha256": "d3c53eac2f6c84636f81d8954b3c49214dd76fcfc66eb3113b27485df54669a1",
+  "notes": "## ArbiBrowser v0.4.375\n\nЧто изменилось в этой версии:\n\n### 🔧 Исправление — MEXC: отказ по цене виден сразу\n\nЕсли MEXC не принимает цену заявки (она слишком далеко от цены последней сделки), терминал сразу показывает эту причину. Раньше ArbiBrowser ещё несколько раз пробовал отправить ту же заявку через форму сайта, каждая попытка занимала около 9 секунд, а в терминале стояло непонятное «заявка не ушла». Что делать: поставьте цену ближе к рынку.\n\n---\nУстановщик для Windows — файл `ArbiBrowser-Setup.exe` ниже. Уже установленная программа предложит обновиться сама."
 }
