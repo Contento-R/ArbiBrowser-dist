@@ -1,8 +1,8 @@
 {
-  "version": "v0.4.381",
-  "name": "ArbiBrowser-update-0.4.381.tar.gz",
-  "url": "https://github.com/Contento-R/ArbiBrowser-dist/releases/download/v0.4.381/ArbiBrowser-update-0.4.381.tar.gz",
-  "urlMirror": "https://cdn.jsdelivr.net/gh/Contento-R/ArbiBrowser-dist@main/ArbiBrowser-update-0.4.381.tar.gz",
-  "sha256": "05d598eb4450589f41b570a3ef3201bb36180b887b734f2825ba9d943cfd23d9",
-  "notes": "## ArbiBrowser v0.4.381\n\nЧто изменилось в этой версии:\n\n### 🔧 Исправление — Профиль снова запускается после обновления, пустые вкладки не плодятся\n\nПосле перезапуска ArbiBrowser браузер профиля мог остаться работать сам по себе: профиль не запускался («профиль не запущен»), а каждая попытка запуска открывала в старом окне ещё одну пустую вкладку about:blank. Теперь ArbiBrowser находит такой осиротевший браузер, закрывает его и запускает профиль заново.\n\n---\nУстановщик для Windows — файл `ArbiBrowser-Setup.exe` ниже. Уже установленная программа предложит обновиться сама."
+  "version": "v0.4.382",
+  "name": "ArbiBrowser-update-0.4.382.tar.gz",
+  "url": "https://github.com/Contento-R/ArbiBrowser-dist/releases/download/v0.4.382/ArbiBrowser-update-0.4.382.tar.gz",
+  "urlMirror": "https://cdn.jsdelivr.net/gh/Contento-R/ArbiBrowser-dist@main/ArbiBrowser-update-0.4.382.tar.gz",
+  "sha256": "d3adf435910b6ab62ba86d8fdf433309ce1b5b10dfd3c5fa7c62273b6cff9b78",
+  "notes": "## ArbiBrowser v0.4.382\n\nЧто изменилось в этой версии:\n\n### 🔧 Исправление — Две запущенные копии ArbiBrowser больше не мешают друг другу\n\nЕсли открыты две копии ArbiBrowser, профиль, уже открытый в одной, другая не трогает: в журнале появится подсказка закрыть лишнюю копию. Закрывается только браузер, оставшийся без хозяина после перезапуска.\n\n---\nУстановщик для Windows — файл `ArbiBrowser-Setup.exe` ниже. Уже установленная программа предложит обновиться сама."
 }
